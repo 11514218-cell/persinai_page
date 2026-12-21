@@ -6,53 +6,49 @@
 <meta name="theme-color" content="#176b45">
 <title>葉羽歆｜個人介紹</title>
 <style>
-:root{--forest:#176b45;--leaf:#2f8b5b;--mint:#eaf5ed;--cream:#f8fbf7;--ink:#20352a;--muted:#63766a}
+:root{--forest:#145b3c;--leaf:#31845a;--mint:#e8f3e9;--paper:#fbfcf8;--ink:#24372b;--muted:#68796c}
 *{box-sizing:border-box}
-body{margin:0;font-family:system-ui,-apple-system,"Noto Sans TC",sans-serif;background:var(--cream);color:var(--ink);line-height:1.7}
-header{background:linear-gradient(135deg,#125638,#278657);color:white;padding:48px 7vw 42px;text-align:center}
-header .eyebrow{font-size:.82rem;letter-spacing:.2em;font-weight:750;opacity:.88}
-header h1{font-size:clamp(2.8rem,8vw,5rem);line-height:1.15;margin:10px 0 6px}
-header p{margin:0;font-size:1.05rem;opacity:.92}
-main{max-width:900px;margin:0 auto;padding:34px 7vw 70px}
-.profile-line{text-align:center;color:var(--muted);margin:0 auto 28px}
-.cards{display:grid;grid-template-columns:1fr 1fr;gap:20px}
-.card{background:white;border:1px solid #e0ece2;border-radius:22px;padding:26px;box-shadow:0 12px 30px #174c2b0b}
-.card h2{margin:0 0 15px;color:var(--forest);font-size:1.3rem}
-.number{font-size:2rem;font-weight:850;color:var(--leaf);line-height:1.2}
-.skill{font-size:1.08rem;color:var(--muted);margin-top:8px}
-.tag-list{display:flex;flex-wrap:wrap;gap:10px}
-.tag{background:var(--mint);color:#236443;padding:8px 14px;border-radius:999px;font-weight:650}
-.wide{grid-column:1/-1}
-footer{text-align:center;padding:20px;color:#6b8071;background:#edf5ee;font-size:.9rem}
-@media(max-width:620px){header{padding:38px 6vw 34px}main{padding:26px 6vw 54px}.cards{grid-template-columns:1fr}.wide{grid-column:auto}}
+body{margin:0;font-family:system-ui,-apple-system,"Noto Sans TC",sans-serif;background:var(--paper);color:var(--ink);line-height:1.7}
+header{position:relative;overflow:hidden;background:linear-gradient(135deg,#104a32,#267b50);color:#fff;text-align:center;padding:64px 7vw 56px}
+header:before,header:after{content:"";position:absolute;border:1px solid #ffffff25;border-radius:50%;width:260px;height:260px}
+header:before{left:-110px;top:-145px}header:after{right:-110px;bottom:-180px}
+.eyebrow{font-size:.78rem;letter-spacing:.24em;font-weight:750;opacity:.85}
+h1{font-size:clamp(2.8rem,8vw,5rem);line-height:1.15;margin:12px 0 8px;letter-spacing:.08em}
+header p{margin:0;font-size:1.08rem;opacity:.92}
+main{max-width:900px;margin:0 auto;padding:42px 7vw 76px}
+.intro{text-align:center;color:var(--muted);margin:0 auto 30px}
+.section-title{text-align:center;color:var(--forest);font-size:1.45rem;margin:0 0 20px}
+.info{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-bottom:34px}
+.info span{background:#edf5ed;border:1px solid #dceadd;color:var(--forest);border-radius:999px;padding:8px 17px;font-weight:700}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.card{background:#fff;border:1px solid #e1eae1;border-radius:22px;padding:25px;box-shadow:0 12px 28px #164d2a0b;display:flex;align-items:center;gap:17px;min-height:125px}
+.emoji{width:54px;height:54px;display:grid;place-items:center;flex:none;border-radius:17px;background:var(--mint);font-size:1.7rem}
+.card h3{margin:0;color:var(--forest);font-size:1.18rem}
+.card p{margin:3px 0 0;color:var(--muted);font-size:.93rem}
+footer{text-align:center;padding:22px;color:#6b8071;background:#edf5ee;font-size:.9rem}
+@media(max-width:600px){header{padding:48px 6vw 42px}main{padding:30px 6vw 54px}.cards{grid-template-columns:1fr}.card{min-height:105px}}
 </style>
 </head>
 <body>
 <header>
   <div class="eyebrow">MY PERSONAL PAGE</div>
   <h1>葉羽歆</h1>
-  <p>食一仁・18號</p>
+  <p>食一仁 ・ 18 號</p>
 </header>
 <main>
-  <p class="profile-line">嗨！歡迎來到我的個人頁面，和我一起認識生活中的小興趣。</p>
-  <section class="cards" aria-label="個人資料">
-    <article class="card">
-      <h2>基本資料</h2>
-      <div class="number">18 號</div>
-      <div class="skill">班級：食一仁</div>
-    </article>
-    <article class="card">
-      <h2>我的興趣</h2>
-      <div class="tag-list">
-        <span class="tag">睡覺</span><span class="tag">手作</span><span class="tag">素描</span><span class="tag">聽歌</span>
-      </div>
-    </article>
-    <article class="card wide">
-      <h2>我的專長</h2>
-      <p class="skill">待開發中 ✨</p>
-    </article>
+  <p class="intro">嗨！歡迎來到我的個人小天地 🌿</p>
+  <div class="info" aria-label="基本資料">
+    <span>班級｜食一仁</span>
+    <span>座號｜18 號</span>
+  </div>
+  <h2 class="section-title">我的興趣</h2>
+  <section class="cards" aria-label="興趣">
+    <article class="card"><div class="emoji" aria-hidden="true">🌙</div><div><h3>睡覺</h3><p>好好休息，充飽電再出發。</p></div></article>
+    <article class="card"><div class="emoji" aria-hidden="true">🧵</div><div><h3>手作</h3><p>動手創作，享受製作的樂趣。</p></div></article>
+    <article class="card"><div class="emoji" aria-hidden="true">✏️</div><div><h3>素描</h3><p>用線條畫下眼中的世界。</p></div></article>
+    <article class="card"><div class="emoji" aria-hidden="true">🎧</div><div><h3>聽歌</h3><p>讓喜歡的旋律陪伴日常。</p></div></article>
   </section>
 </main>
-<footer>© 2026 葉羽歆 · 以綠意記錄我的小世界</footer>
+<footer>© 2026 葉羽歆 · My Little Green World</footer>
 </body>
 </html>
