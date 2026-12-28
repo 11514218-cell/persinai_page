@@ -12,7 +12,7 @@ body{margin:0;font-family:system-ui,-apple-system,"Noto Sans TC",sans-serif;back
 header{position:relative;overflow:hidden;background:linear-gradient(135deg,#104a32,#267b50);color:#fff;text-align:center;padding:48px 7vw 56px}
 header:before,header:after{content:"";position:absolute;border:1px solid #ffffff25;border-radius:50%;width:260px;height:260px}
 header:before{left:-110px;top:-145px}header:after{right:-110px;bottom:-180px}
-.avatar{width:132px;height:132px;object-fit:cover;border-radius:50%;border:5px solid #ffffffd9;box-shadow:0 8px 24px #082b1b55;display:block;margin:0 auto 17px;position:relative;z-index:1}
+.avatar{width:132px;height:132px;border-radius:50%;border:5px solid #ffffffd9;box-shadow:0 8px 24px #082b1b55;display:grid;place-items:center;margin:0 auto 17px;position:relative;z-index:1;background:linear-gradient(145deg,#f1faef,#c9e8ce);overflow:hidden}.avatar svg{width:88%;height:88%;display:block}
 .eyebrow{font-size:.78rem;letter-spacing:.24em;font-weight:750;opacity:.85;position:relative;z-index:1}
 h1{font-size:clamp(2.8rem,8vw,5rem);line-height:1.15;margin:12px 0 8px;letter-spacing:.08em;position:relative;z-index:1}
 header p{margin:0;font-size:1.08rem;opacity:.92;position:relative;z-index:1}
@@ -32,7 +32,16 @@ footer{text-align:center;padding:22px;color:#6b8071;background:#edf5ee;font-size
 </head>
 <body>
 <header>
-  <img class="avatar" src="data:image/jpeg;base64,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" alt="葉羽歆的頭像">
+  <div class="avatar" role="img" aria-label="清晰的綠色葉片插畫頭像">
+    <svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <circle cx="60" cy="60" r="56" fill="#e6f4e7"/>
+      <path d="M24 83C25 54 43 29 91 20C91 64 69 91 39 93" fill="#3b9560"/>
+      <path d="M31 88C48 65 65 48 86 30" fill="none" stroke="#f5fff4" stroke-width="3.5" stroke-linecap="round"/>
+      <path d="M48 68C45 54 48 43 56 34M62 55C75 54 82 58 87 65M39 80C38 69 32 62 24 58" fill="none" stroke="#f5fff4" stroke-width="2.8" stroke-linecap="round"/>
+      <path d="M26 95C43 87 61 85 82 91" fill="none" stroke="#247449" stroke-width="4" stroke-linecap="round"/>
+      <circle cx="91" cy="27" r="5" fill="#f4d98b"/>
+    </svg>
+  </div>
   <div class="eyebrow">MY PERSONAL PAGE</div>
   <h1>葉羽歆</h1>
   <p>食一仁 ・ 18 號</p>
